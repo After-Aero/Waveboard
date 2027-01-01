@@ -1,0 +1,21 @@
+extension Pairing {
+    var previewContent: NSView { panel.contentView! }
+    func preview() {
+        panel.contentView!.wantsLayer = true
+        panel.contentView!.layer?.backgroundColor = NSColor.windowBackgroundColor.cgColor
+        panel.contentView!.displayIfNeeded()
+        chooser.addItem(withTitle: "No authorized USB device")
+        chooser.isEnabled = false
+        pair.isEnabled = false
+        note.stringValue = "Connect with a USB data cable, unlock the device and click Refresh. Your current Wi-Fi session can stay connected."
+    }
+}
+extension Pairing {
+    func startMockScan() { scan() }
+    var ready: Bool { return !busy && pair.isEnabled }
+    func selectMock() {
+        guard let i = candidates.firstIndex(where: { $0.serial == "NEW123" }) else { fatalError("Missing new device") }
+        chooser.selectItem(at: i)
+        pairDevice()
+    }
+}

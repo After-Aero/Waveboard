@@ -1,0 +1,45 @@
+# Local configuration, credentials and signing files
+.env
+.env.*
+*.env
+local.properties
+*.local
+.android/
+adbkey*
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+.waveboard-local-signing/
+wake-signing.txt
+Signing/
+*.log
+
+# Generated apps, debug products and caches
+build/
+.cache/
+DerivedData/
+*.app/
+*.dSYM/
+AppIcon.iconset/
+*.apk
+*.idsig
+*.aab
+*.class
+*.dex
+*.jar
+.gradle/
+.swiftpm/
+.build/
+
+# Finder and editors
+.DS_Store
+._*
+.idea/
+.vscode/
+xcuserdata/
+*.xcuserstate

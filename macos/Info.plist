@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>Waveboard</string>
+  <key>CFBundleName</key><string>Waveboard</string>
+  <key>CFBundleDisplayName</key><string>Waveboard</string>
+  <key>CFBundleIdentifier</key><string>io.github.after-aero.Waveboard</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>CFBundleShortVersionString</key><string>1.0.1</string>
+  <key>LSMinimumSystemVersion</key><string>13.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSLocalNetworkUsageDescription</key><string>Find your paired Android device on Wi-Fi to receive copied text.</string>
+  <key>NSBonjourServices</key><array><string>_adb-tls-connect._tcp</string></array>
+</dict>
+</plist>
